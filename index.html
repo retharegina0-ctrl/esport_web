@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SportEdu - Dunia Olahraga</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #26364a;
+        }
+
+        header {
+            background: #102f50;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: white;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffcc33;
+        }
+
+        section {
+            padding: 65px 8%;
+            scroll-margin-top: 20px;
+        }
+
+        .home {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .home-text {
+            flex: 1;
+            min-width: 260px;
+        }
+
+        .home-text h1 {
+            font-size: 42px;
+            color: #123c69;
+            margin-bottom: 20px;
+        }
+
+        .home-text p {
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .home img {
+            width: 42%;
+            min-width: 260px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #ed493e;
+            color: white;
+            padding: 13px 25px;
+            border-radius: 25px;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #c92e25;
+        }
+
+        h2 {
+            text-align: center;
+            color: #123c69;
+            margin-bottom: 35px;
+            font-size: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            padding: 18px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.10);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-7px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 13px;
+        }
+
+        .card h3 {
+            color: #123c69;
+            margin: 15px 0;
+        }
+
+        .card p {
+            line-height: 1.6;
+            margin-bottom: 18px;
+        }
+
+        .gallery {
+            background: #e4edf7;
+        }
+
+        .about {
+            text-align: center;
+            line-height: 1.9;
+        }
+
+        .about img {
+            width: 100%;
+            max-width: 550px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 20px;
+            margin-top: 25px;
+        }
+
+        .contact {
+            background: #e4edf7;
+        }
+
+        form {
+            max-width: 500px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 18px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 13px;
+            margin: 10px 0;
+            border: 1px solid #b8cde0;
+            border-radius: 10px;
+            font-family: Arial, sans-serif;
+            font-size: 15px;
+        }
+
+        textarea {
+            height: 120px;
+            resize: vertical;
+        }
+
+        footer {
+            background: #102f50;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+
+        @media (max-width: 650px) {
+            header {
+                justify-content: center;
+                gap: 15px;
+            }
+
+            nav {
+                text-align: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .home {
+                text-align: center;
+            }
+
+            .home img {
+                width: 100%;
+                min-width: 100%;
+            }
+
+            .home-text h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo">🏆 SportEdu</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#materi">Materi</a>
+            <a href="#galeri">Galeri</a>
+            <a href="#tentang">Tentang</a>
+            <a href="#kontak">Kontak</a>
+        </nav>
+    </header>
+
+    <!-- HOME -->
+    <section class="home" id="home">
+
+        <div class="home-text">
+            <h1>Welcome to SportEdu! ⚽</h1>
+
+            <p>
+                Selamat datang di SportEdu!
+                Website pendidikan olahraga yang
+                membantu kamu mengenal berbagai
+                cabang olahraga, mempelajari teknik
+                dasar, menjaga kesehatan tubuh,
+                dan meningkatkan semangat sportivitas.
+                Ayo bergerak dan jadilah lebih sehat!
+            </p>
+
+            <a href="#materi" class="btn">Mulai Belajar</a>
+        </div>
+
+        <img
+            src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800"
+            alt="Atlet sedang berlari">
+    </section>
+
+    <!-- MATERI -->
+    <section id="materi">
+
+        <h2>🏅 Materi Pembelajaran Olahraga</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?w=600"
+                    alt="Sepak bola">
+
+                <h3>⚽ Sepak Bola</h3>
+
+                <p>
+                    Pelajari teknik dasar sepak bola,
+                    mulai dari passing, dribbling,
+                    shooting, hingga peraturan permainan.
+                </p>
+
+                <a href="#kontak" class="btn">Pelajari</a>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=600"
+                    alt="Bola basket">
+
+                <h3>🏀 Bola Basket</h3>
+
+                <p>
+                    Kenali teknik dribbling, passing,
+                    shooting, lay-up, dan aturan
+                    permainan bola basket.
+                </p>
+
+                <a href="#kontak" class="btn">Pelajari</a>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1592656094267-764a45160876?w=600"
+                    alt="Bola voli">
+
+                <h3>🏐 Bola Voli</h3>
+
+                <p>
+                    Pelajari teknik servis, passing,
+                    smash, blocking, dan kerja sama
+                    dalam permainan bola voli.
+                </p>
+
+                <a href="#kontak" class="btn">Pelajari</a>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1626224583764-f87db24ac4ea?w=600"
+                    alt="Bulu tangkis">
+
+                <h3>🏸 Bulu Tangkis</h3>
+
+                <p>
+                    Pelajari teknik memegang raket,
+                    servis, smash, dropshot,
+                    dan peraturan bulu tangkis.
+                </p>
+
+                <a href="#kontak" class="btn">Pelajari</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GALERI -->
+    <section class="gallery" id="galeri">
+
+        <h2>📸 Galeri Kegiatan Olahraga</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1521412644187-c49fa049e84d?w=600"
+                    alt="Kegiatan sepak bola">
+
+                <h3>Pertandingan Olahraga</h3>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1517649763962-0c623066013b?w=600"
+                    alt="Kegiatan bersepeda">
+
+                <h3>Bersepeda</h3>
+            </div>
+
+            <div class="card">
+                <img
+                    src="https://images.unsplash.com/photo-1530549387789-4c1017266635?w=600"
+                    alt="Olahraga renang">
+
+                <h3>Olahraga Renang</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="about" id="tentang">
+
+        <h2>💪 Tentang SportEdu</h2>
+
+        <p>
+            SportEdu adalah website pendidikan
+            yang berfokus pada dunia olahraga
+            dan kesehatan jasmani. Website ini
+            bertujuan memberikan informasi tentang
+            berbagai cabang olahraga, teknik dasar
+            permainan, serta pentingnya menjaga
+            kebugaran tubuh. Kami percaya bahwa
+            olahraga dapat membentuk tubuh yang
+            sehat, mental yang kuat, disiplin,
+            kerja sama, dan sikap sportif.
+        </p>
+
+        <img
+            src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=800"
+            alt="Aktivitas olahraga dan kebugaran">
+
+    </section>
+
+    <!-- KONTAK -->
+    <section class="contact" id="kontak">
+
+        <h2>📩 Hubungi Kami</h2>
+
+        <form id="contactForm">
+
+            <input
+                type="text"
+                id="nama"
+                placeholder="Nama Lengkap"
+                required>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email"
+                required>
+
+            <textarea
+                id="pesan"
+                placeholder="Tulis pesan kamu..."
+                required></textarea>
+
+            <button class="btn" type="submit">
+                Kirim Pesan
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>
+            © 2026 SportEdu |
+            Sehat, Aktif, Sportif! 🏆
+        </p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script>
+        const contactForm = document.getElementById("contactForm");
+
+        contactForm.addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const nama = document.getElementById("nama").value;
+
+            alert("Terima kasih, " + nama +
+                  "! Pesan kamu berhasil diterima.");
+
+            contactForm.reset();
+
+        });
+    </script>
+
+</body>
+</html>
